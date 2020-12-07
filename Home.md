@@ -38,6 +38,11 @@
 ![](https://github.com/parikhs97/SharedCalc/blob/main/Images/step6.JPG)
 6. To exit, close tab. 
 
+### Database Structure 
+Created a database in PHPMyAdmin. This is a MySql DB. 
+Currently, the database consist of two columns: UserName and Calculation
+![](https://github.com/parikhs97/SharedCalc/blob/main/Images/databaseScreenshot.JPG)
+
 
 
 
