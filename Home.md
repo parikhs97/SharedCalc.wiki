@@ -1,6 +1,6 @@
 # **Welcome to the SharedCalc Wiki!**
 ## Calculator
-[Click here to go to the web application](https://sharedcalculator.000webhostapp.com/)
+[Click here to go to the web application](https://shreyacalc.000webhostapp.com/)
 
 ## Introduction
 * A web application which logs calculations as they happen and shares those calculations with everyone connected to the app.
